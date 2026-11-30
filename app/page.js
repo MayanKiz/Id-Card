@@ -10,8 +10,8 @@ export default function Home() {
         strapColor="#111111"
         finish="glossy"
         orientation="portrait"
-        size={0.78}
-        strapLength={0.7}
+        size={0.56}
+        strapLength={0.38}
         interactive
         intro
         style={{ width: '100vw', height: '100vh' }}
